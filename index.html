@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>artbykookie — Custom Pet Portraits | KanchanBhoj</title>
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=DM+Sans:wght@200;300;400;500;600&display=swap" rel="stylesheet">
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Preloader -->
+  <div class="preloader">
+    <div class="preloader-paw">🐾</div>
+    <div class="preloader-text">artbykookie</div>
+    <div class="preloader-sub">Custom Pet Portraits</div>
+  </div>
+
+  <!-- Navigation -->
+  <nav>
+    <a href="#" class="nav-logo">
+      <span class="nav-logo-main">artbykookie</span>
+      <span class="nav-logo-sub">KanchanBhoj</span>
+    </a>
+    <div class="nav-links">
+      <a href="#process">How It Works</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#testimonials">Reviews</a>
+      <a href="#contact">Contact</a>
+      <a href="#" target="_blank" id="nav-ig">Instagram</a>
+      <a href="#contact" class="nav-cta">Get Yours</a>
+    </div>
+    <button class="hamburger" onclick="toggleMobileNav()">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- Mobile Nav -->
+  <div class="mobile-nav" id="mobileNav">
+    <a href="#process" onclick="toggleMobileNav()">How It Works</a>
+    <a href="#gallery" onclick="toggleMobileNav()">Gallery</a>
+    <a href="#testimonials" onclick="toggleMobileNav()">Reviews</a>
+    <a href="#contact" onclick="toggleMobileNav()">Contact</a>
+    <a href="#" target="_blank" id="mobile-ig">Instagram</a>
+  </div>
+
+  <!-- ═══════════════════════════════════ -->
+  <!-- HERO -->
+  <!-- ═══════════════════════════════════ -->
+  <section class="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-grain"></div>
+    <div class="hero-deco">🐾</div>
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span class="paw-mini">🐾</span>
+        <span>Handcrafted with Love</span>
+      </div>
+      <h1 class="hero-title">Turn Your Pet Into a <span class="gold"><em>Masterpiece</em></span></h1>
+      <p class="hero-desc">Custom hand-painted portraits that capture your pet's unique personality and soul. Each piece is lovingly crafted on premium canvas — a timeless keepsake you'll treasure forever.</p>
+      <div class="hero-actions">
+        <a href="#contact" class="btn btn-gold">Get Your Portrait</a>
+        <a href="#gallery" class="btn btn-ghost">View Gallery</a>
+      </div>
+      <div class="hero-stats">
+        <div>
+          <div class="hero-stat-num" id="stat-portraits">150+</div>
+          <div class="hero-stat-label">Portraits Done</div>
+        </div>
+        <div>
+          <div class="hero-stat-num">⭐ 4.9</div>
+          <div class="hero-stat-label">Customer Rating</div>
+        </div>
+        <div>
+          <div class="hero-stat-num" id="stat-parents">100+</div>
+          <div class="hero-stat-label">Happy Pet Parents</div>
+        </div>
+      </div>
+    </div>
+    <div class="hero-image">
+      <img src="https://images.unsplash.com/photo-1587300003388-59208cc962cb?w=600&h=750&fit=crop" alt="Pet Portrait">
+    </div>
+  </section>
+
+  <!-- Marquee -->
+  <div class="marquee-strip">
+    <div class="marquee-inner">
+      <span class="marquee-item"><span class="dot">✦</span>Dogs</span>
+      <span class="marquee-item"><span class="dot">✦</span>Cats</span>
+      <span class="marquee-item"><span class="dot">✦</span>Birds</span>
+      <span class="marquee-item"><span class="dot">✦</span>Horses</span>
+      <span class="marquee-item"><span class="dot">✦</span>Rabbits</span>
+      <span class="marquee-item"><span class="dot">✦</span>Oil on Canvas</span>
+      <span class="marquee-item"><span class="dot">✦</span>Watercolor</span>
+      <span class="marquee-item"><span class="dot">✦</span>Acrylic</span>
+      <span class="marquee-item"><span class="dot">✦</span>Custom Frames</span>
+      <span class="marquee-item"><span class="dot">✦</span>Free Shipping</span>
+      <!-- Duplicate for seamless loop -->
+      <span class="marquee-item"><span class="dot">✦</span>Dogs</span>
+      <span class="marquee-item"><span class="dot">✦</span>Cats</span>
+      <span class="marquee-item"><span class="dot">✦</span>Birds</span>
+      <span class="marquee-item"><span class="dot">✦</span>Horses</span>
+      <span class="marquee-item"><span class="dot">✦</span>Rabbits</span>
+      <span class="marquee-item"><span class="dot">✦</span>Oil on Canvas</span>
+      <span class="marquee-item"><span class="dot">✦</span>Watercolor</span>
+      <span class="marquee-item"><span class="dot">✦</span>Acrylic</span>
+      <span class="marquee-item"><span class="dot">✦</span>Custom Frames</span>
+      <span class="marquee-item"><span class="dot">✦</span>Free Shipping</span>
+    </div>
+  </div>
+
+  <!-- ═══════════════════════════════════ -->
+  <!-- HOW IT WORKS -->
+  <!-- ═══════════════════════════════════ -->
+  <section id="process">
+    <div class="section-header reveal">
+      <p class="section-eyebrow">How It Works</p>
+      <h2 class="section-title">Three Simple Steps to a <span class="gold">Paw-fect</span> Portrait</h2>
+      <p class="section-desc">No complicated process — just send a photo, and I'll handle the rest.</p>
+    </div>
+    <div class="process-grid">
+      <div class="process-card reveal">
+        <span class="process-num">01</span>
+        <div class="process-icon">📸</div>
+        <h3>Send a Photo</h3>
+        <p>Share your favourite photo of your pet. The clearer the better — we want to capture every adorable detail.</p>
+      </div>
+      <div class="process-card reveal">
+        <span class="process-num">02</span>
+        <div class="process-icon">🎨</div>
+        <h3>I Paint It</h3>
+        <p>Using oil, acrylic, or watercolor on premium canvas, I hand-paint every whisker, every glint in their eyes.</p>
+      </div>
+      <div class="process-card reveal">
+        <span class="process-num">03</span>
+        <div class="process-icon">🖼️</div>
+        <h3>You Treasure It</h3>
+        <p>Receive your framed masterpiece — ready to hang. A timeless keepsake of your best friend.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════ -->
+  <!-- GALLERY -->
+  <!-- ═══════════════════════════════════ -->
+  <section id="gallery">
+    <div class="section-header reveal">
+      <p class="section-eyebrow">Portfolio</p>
+      <h2 class="section-title">The <span class="gold">Gallery</span></h2>
+      <p class="section-desc">Every portrait tells a story. Browse some of my recent commissions.</p>
+    </div>
+    <div class="category-filter reveal" id="category-filter">
+      <!-- Populated by JS -->
+    </div>
+    <div class="gallery-grid" id="gallery-grid">
+      <!-- Populated by JS -->
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════ -->
+  <!-- TESTIMONIALS -->
+  <!-- ═══════════════════════════════════ -->
+  <section id="testimonials">
+    <div class="section-header reveal">
+      <p class="section-eyebrow">Kind Words</p>
+      <h2 class="section-title">Pet Parents <span class="gold">Love It</span></h2>
+      <p class="section-desc">Don't just take my word for it — here's what happy pet parents have to say.</p>
+    </div>
+    <div class="testimonials-grid" id="testimonials-grid">
+      <div class="testimonial-card reveal">
+        <div class="testimonial-stars">★★★★★</div>
+        <p>"I'm absolutely speechless. The portrait captured my golden retriever's soul perfectly. Every visitor asks about it!"</p>
+        <div class="testimonial-author">— Priya S.</div>
+        <div class="testimonial-pet">Pet: Bruno (Golden Retriever)</div>
+      </div>
+      <div class="testimonial-card reveal">
+        <div class="testimonial-stars">★★★★★</div>
+        <p>"We lost our cat last year. This portrait is the most beautiful way to remember her. Kookie's work is truly magical."</p>
+        <div class="testimonial-author">— Rohan M.</div>
+        <div class="testimonial-pet">Pet: Whiskers (Persian Cat)</div>
+      </div>
+      <div class="testimonial-card reveal">
+        <div class="testimonial-stars">★★★★★</div>
+        <p>"Gifted this to my wife for our anniversary — she cried happy tears. The detail and emotion in the painting is incredible."</p>
+        <div class="testimonial-author">— Arjun K.</div>
+        <div class="testimonial-pet">Pet: Coco (Labrador)</div>
+      </div>
+      <div class="testimonial-card reveal">
+        <div class="testimonial-stars">★★★★★</div>
+        <p>"The watercolor style is gorgeous. It looks like something from an art gallery — but it's MY cat! Best purchase I've made."</p>
+        <div class="testimonial-author">— Sneha D.</div>
+        <div class="testimonial-pet">Pet: Luna (Tabby Cat)</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════ -->
+  <!-- INSTAGRAM CTA -->
+  <!-- ═══════════════════════════════════ -->
+  <div class="instagram-section">
+    <div class="ig-paw">🐾</div>
+    <p class="ig-handle"><a href="#" target="_blank" id="ig-cta-link">@artbykookie</a></p>
+    <p class="ig-desc">Follow for process reels, new portraits, and behind-the-easel moments.</p>
+  </div>
+
+  <!-- ═══════════════════════════════════ -->
+  <!-- CONTACT -->
+  <!-- ═══════════════════════════════════ -->
+  <section id="contact">
+    <p class="section-eyebrow reveal">Get In Touch</p>
+    <h2 class="section-title reveal">Ready to Immortalise<br>Your <span class="gold">Best Friend?</span></h2>
+    <p class="section-desc reveal" style="margin: 0 auto 2.5rem;">Send me a photo of your pet and let's create something beautiful together.</p>
+    <a href="mailto:hello@artbykookie.com" class="contact-email reveal" id="contact-email">hello@artbykookie.com</a>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <span>&copy; 2026 artbykookie — KanchanBhoj. All rights reserved.</span>
+    <span class="footer-paw">🐾</span>
+    <a href="admin/index.html" class="admin-link">Admin Console &rarr;</a>
+  </footer>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox" onclick="closeLightbox(event)">
+    <button class="lightbox-close" onclick="closeLightbox(event)">&times;</button>
+    <div class="lightbox-content">
+      <img id="lightbox-img" src="" alt="">
+      <div class="lightbox-info">
+        <h3 id="lightbox-title"></h3>
+        <span id="lightbox-meta"></span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="js/main.js"></script>
+</body>
+</html>
